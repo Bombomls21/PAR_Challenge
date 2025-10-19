@@ -1,0 +1,6 @@
+python=3.10.12
+timm==0.9.7
+numpy==1.19.5 
+scipy==1.11.3
+easydict==1.10
+pandas==1.5.3
