@@ -38,7 +38,7 @@ python main_ms/train.py
 
 ## Reference
 
-Zheng, A., Wang, H., Wang, J., Huang, H., He, R., & Hussain, A. (2023). Diverse features discovery transformer for pedestrian attribute recognition (DFDT). Engineering Applications of Artificial Intelligence. PDF: https://aihuazheng.github.io/publications/pdf/2023/2023-Diverse_features_discovery_transformer_for_pedestrian_attribute_recognition.pdf
+Zheng, A., Wang, H., Wang, J., Huang, H., He, R., & Hussain, A. (2023). Diverse features discovery transformer for pedestrian attribute recognition (DFDT). Engineering Applications of Artificial Intelligence. [PDF](https://aihuazheng.github.io/publications/pdf/2023/2023-Diverse_features_discovery_transformer_for_pedestrian_attribute_recognition.pdf)
 
 ---
 
